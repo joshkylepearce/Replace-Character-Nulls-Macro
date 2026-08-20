@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-20T13:24:52Z",
+  "_captured_run_id": "r_e4409797056742c28da890442b4750fa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA product_ref_table_RNC",
+    "NOTE: Wrote product_ref_table_RNC (11 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 11 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

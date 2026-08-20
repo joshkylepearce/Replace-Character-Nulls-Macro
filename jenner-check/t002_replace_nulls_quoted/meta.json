@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_replace_nulls_quoted",
+  "source_file": "Replace Character Nulls Macro.sas",
+  "source_blob_sha": "c0f0b235210f14e3694e9cb9d473e2905906b499",
+  "source_commit": "b1e2e3fd751c235cb62d3c0dc9c70791d0cee210",
+  "notes": "Repo's %replace_nulls_character macro plus its own Example 2 (product_ref_table datalines, quoted 'UNK' value) verbatim; exercises the macro's quote-stripping/re-quoting branch, distinct from Example 1's unquoted path. Added a trailing PROC PRINT (not present in the source file) for visible confirmation."
+}

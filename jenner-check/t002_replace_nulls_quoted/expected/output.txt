@@ -1,0 +1,14 @@
+
+  Obs  product_id   product_desc
+    1           1  Credit Card
+    2           2  Mortgage
+    3           3  Insurance
+    4           4  Savings
+    5           5  Term Deposit
+    6           6  Transactional
+    7           7  Pension
+    8           8  Personal Loan
+    9           9  Business Loan
+   10          10  Other
+   11          11  UNK
+
